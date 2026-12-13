@@ -1,111 +1,568 @@
 {
-  "updated": "2026-12-13",
-  "items": [
-    {
-      "no": "01",
-      "name": "헬로키티 빼꼼 탁상 무드등",
-      "category": "키덜트",
-      "price": 26500,
-      "discount": 24,
-      "image": "assets/items/01.jpg",
-      "link": "https://link.coupang.com/a/jqkXuQuumi"
-    },
-    {
-      "no": "02",
-      "name": "대호토이즈 벤츠 AMG G63 RC카 (1:14, 화이트)",
-      "category": "키덜트",
-      "price": 44820,
-      "discount": 4,
-      "image": "assets/items/02.jpg",
-      "link": "https://link.coupang.com/a/jrME0tiOM8"
-    },
-    {
-      "no": "03",
-      "name": "베이스어스 4세대 블루라이트차단 모니터 LED 조명 스크린바",
-      "category": "데스크테리어",
-      "price": 44010,
-      "discount": 26,
-      "image": "assets/items/03.jpg",
-      "link": "https://link.coupang.com/a/jrLQuYwpye"
-    },
-    {
-      "no": "04",
-      "name": "샤오미 무선 미니 청소기 SSXCQ01XY",
-      "category": "차량",
-      "price": 56620,
-      "discount": 5,
-      "image": "assets/items/04.jpg",
-      "link": "https://link.coupang.com/a/jrLO6u6UJE"
-    },
-    {
-      "no": "05",
-      "name": "프리플로우 아콘 AK74 노브 LCD 유무선 기계식 키보드 (저소음 라임V3)",
-      "category": "IT",
-      "price": 77000,
-      "discount": 13,
-      "image": "assets/items/05.jpg",
-      "link": "https://link.coupang.com/a/jrMfHacmKi"
-    },
-    {
-      "no": "06",
-      "name": "앱코 K560 축교환 레인보우 무빙 LED 기계식 키보드 (적축)",
-      "category": "IT",
-      "price": 30900,
-      "discount": 0,
-      "image": "assets/items/06.jpg",
-      "link": "https://link.coupang.com/a/jrMJuEch08"
-    },
-    {
-      "no": "07",
-      "name": "디붐 디투 프로 픽셀아트 미니 블루투스 스피커",
-      "category": "데스크테리어",
-      "price": 85120,
-      "image": "assets/items/07.jpg",
-      "link": "https://link.coupang.com/a/jrS1uBhywu",
-      "discount": 34
-    },
-    {
-      "no": "08",
-      "name": "디붐 타임즈게이트 2세대 픽셀아트 디스플레이보드",
-      "category": "데스크테리어",
-      "price": 140400,
-      "image": "assets/items/08.jpg",
-      "link": "https://link.coupang.com/a/jrTw30WkuG",
-      "discount": 10
-    },
-    {
-      "no": "09",
-      "name": "샤오미 LED 컴퓨터 모니터 조명 라이트 바, 블랙",
-      "category": "데스크테리어",
-      "price": 50940,
-      "image": "assets/items/09.jpg",
-      "link": "https://link.coupang.com/a/jrTJinSgQm",
-      "discount": 10
-    },
-    {
-      "no": "10",
-      "name": "플레오맥스 RGB LED 국기 장패드 PMP-RGB5",
-      "category": "데스크테리어",
-      "price": 13120,
-      "image": "assets/items/10.jpg",
-      "link": "https://link.coupang.com/a/jrTNYUl9sO"
-    },
-    {
-      "no": "11",
-      "name": "카멜 싱글 거치대 모니터암 CA1, 화이트",
-      "category": "데스크테리어",
-      "price": 29000,
-      "image": "assets/items/11.jpg",
-      "link": "https://link.coupang.com/a/jrTRUG3tGS"
-    },
-    {
-      "no": "12",
-      "name": "루메나 LED 캠핑랜턴 5.1CH MAX 2, 메탈릭베이지",
-      "category": "캠핑",
-      "price": 169000,
-      "image": "assets/items/12.jpg",
-      "link": "https://link.coupang.com/a/jrTWUMz6xU",
-      "discount": 22
-    }
-  ]
+ "updated": "2026-12-13",
+ "items": [
+  {
+   "no": "01",
+   "name": "헬로키티 빼꼼 탁상 무드등",
+   "category": "키덜트",
+   "price": 26500,
+   "discount": 24,
+   "image": "assets/items/01.jpg",
+   "link": "https://link.coupang.com/a/jqkXuQuumi"
+  },
+  {
+   "no": "02",
+   "name": "대호토이즈 벤츠 AMG G63 RC카 (1:14, 화이트)",
+   "category": "키덜트",
+   "price": 44820,
+   "discount": 4,
+   "image": "assets/items/02.jpg",
+   "link": "https://link.coupang.com/a/jrME0tiOM8"
+  },
+  {
+   "no": "03",
+   "name": "베이스어스 4세대 블루라이트차단 모니터 LED 조명 스크린바",
+   "category": "데스크테리어",
+   "price": 44010,
+   "discount": 26,
+   "image": "assets/items/03.jpg",
+   "link": "https://link.coupang.com/a/jrLQuYwpye"
+  },
+  {
+   "no": "04",
+   "name": "샤오미 무선 미니 청소기 SSXCQ01XY",
+   "category": "차량",
+   "price": 56620,
+   "discount": 5,
+   "image": "assets/items/04.jpg",
+   "link": "https://link.coupang.com/a/jrLO6u6UJE"
+  },
+  {
+   "no": "05",
+   "name": "프리플로우 아콘 AK74 노브 LCD 유무선 기계식 키보드 (저소음 라임V3)",
+   "category": "IT",
+   "price": 77000,
+   "discount": 13,
+   "image": "assets/items/05.jpg",
+   "link": "https://link.coupang.com/a/jrMfHacmKi"
+  },
+  {
+   "no": "06",
+   "name": "앱코 K560 축교환 레인보우 무빙 LED 기계식 키보드 (적축)",
+   "category": "IT",
+   "price": 30900,
+   "discount": 0,
+   "image": "assets/items/06.jpg",
+   "link": "https://link.coupang.com/a/jrMJuEch08"
+  },
+  {
+   "no": "07",
+   "name": "디붐 디투 프로 픽셀아트 미니 블루투스 스피커",
+   "category": "데스크테리어",
+   "price": 85120,
+   "image": "assets/items/07.jpg",
+   "link": "https://link.coupang.com/a/jrS1uBhywu",
+   "discount": 34
+  },
+  {
+   "no": "08",
+   "name": "디붐 타임즈게이트 2세대 픽셀아트 디스플레이보드",
+   "category": "데스크테리어",
+   "price": 140400,
+   "image": "assets/items/08.jpg",
+   "link": "https://link.coupang.com/a/jrTw30WkuG",
+   "discount": 10
+  },
+  {
+   "no": "09",
+   "name": "샤오미 LED 컴퓨터 모니터 조명 라이트 바, 블랙",
+   "category": "데스크테리어",
+   "price": 50940,
+   "image": "assets/items/09.jpg",
+   "link": "https://link.coupang.com/a/jrTJinSgQm",
+   "discount": 10
+  },
+  {
+   "no": "10",
+   "name": "플레오맥스 RGB LED 국기 장패드 PMP-RGB5",
+   "category": "데스크테리어",
+   "price": 13120,
+   "image": "assets/items/10.jpg",
+   "link": "https://link.coupang.com/a/jrTNYUl9sO"
+  },
+  {
+   "no": "11",
+   "name": "카멜 싱글 거치대 모니터암 CA1, 화이트",
+   "category": "데스크테리어",
+   "price": 29000,
+   "image": "assets/items/11.jpg",
+   "link": "https://link.coupang.com/a/jrTRUG3tGS"
+  },
+  {
+   "no": "12",
+   "name": "루메나 LED 캠핑랜턴 5.1CH MAX 2, 메탈릭베이지",
+   "category": "캠핑",
+   "price": 169000,
+   "image": "assets/items/12.jpg",
+   "link": "https://link.coupang.com/a/jrTWUMz6xU",
+   "discount": 22
+  },
+  {
+   "no": "13",
+   "name": "건담 PG UNLEASHED 1:60 뉴 건담",
+   "category": "키덜트",
+   "price": 648000,
+   "discount": 28,
+   "image": "assets/items/13.jpg",
+   "link": "https://www.coupang.com/vp/products/9359911914?vendorItemId=96090988871"
+  },
+  {
+   "no": "14",
+   "name": "MG 1/100 하이뉴건담 ver.Ka",
+   "category": "키덜트",
+   "price": 120900,
+   "image": "assets/items/14.jpg",
+   "link": "https://www.coupang.com/vp/products/6566409459?vendorItemId=89237603352"
+  },
+  {
+   "no": "15",
+   "name": "다이캐스트 1:24 람보르기니 레부엘토",
+   "category": "키덜트",
+   "price": 34800,
+   "discount": 18,
+   "image": "assets/items/15.jpg",
+   "link": "https://www.coupang.com/vp/products/8609194651?vendorItemId=91974277781"
+  },
+  {
+   "no": "16",
+   "name": "다이캐스트 1:24 벤츠 AMG 비전 그란 투리스모",
+   "category": "키덜트",
+   "price": 39800,
+   "image": "assets/items/16.jpg",
+   "link": "https://www.coupang.com/vp/products/8593602523?vendorItemId=91923375127"
+  },
+  {
+   "no": "17",
+   "name": "토미카 개러지 프리미엄 블랙 에디션",
+   "category": "키덜트",
+   "priceText": "가격 확인",
+   "image": "assets/items/17.jpg",
+   "link": "https://www.coupang.com/vp/products/8589605431"
+  },
+  {
+   "no": "18",
+   "name": "반다이 MG 징크스",
+   "category": "키덜트",
+   "price": 64800,
+   "discount": 15,
+   "image": "assets/items/18.jpg",
+   "link": "https://www.coupang.com/vp/products/88828030?vendorItemId=90559202796"
+  },
+  {
+   "no": "19",
+   "name": "반다이 MG 릭디아스 크와트로 전용기",
+   "category": "키덜트",
+   "price": 47990,
+   "discount": 20,
+   "image": "assets/items/19.jpg",
+   "link": "https://www.coupang.com/vp/products/7928207131"
+  },
+  {
+   "no": "20",
+   "name": "원피스 니카 루피 기어5 피규어",
+   "category": "키덜트",
+   "price": 24990,
+   "image": "assets/items/20.jpg",
+   "link": "https://www.coupang.com/vp/products/9691163796?vendorItemId=95913699073"
+  },
+  {
+   "no": "21",
+   "name": "반프레스토 드래곤볼 GT 초사이어인4 오지터",
+   "category": "키덜트",
+   "price": 45200,
+   "image": "assets/items/21.jpg",
+   "link": "https://www.coupang.com/vp/products/9753847803"
+  },
+  {
+   "no": "22",
+   "name": "토미카 프리미엄 언리미티드 은하철도 999",
+   "category": "키덜트",
+   "price": 9710,
+   "discount": 28,
+   "image": "assets/items/22.jpg",
+   "link": "https://www.coupang.com/vp/products/8850524317?vendorItemId=92788176557"
+  },
+  {
+   "no": "23",
+   "name": "인피니티 미러 LED 큐브 무드등",
+   "category": "데스크테리어",
+   "price": 55900,
+   "image": "assets/items/23.jpg",
+   "link": "https://www.coupang.com/vp/products/9447942032"
+  },
+  {
+   "no": "24",
+   "name": "자기부상 비행 하우스 LED 스피커",
+   "category": "데스크테리어",
+   "price": 149900,
+   "image": "assets/items/24.jpg",
+   "link": "https://www.coupang.com/vp/products/9297170293"
+  },
+  {
+   "no": "25",
+   "name": "투명 플로팅 블루투스 스피커",
+   "category": "데스크테리어",
+   "price": 79800,
+   "image": "assets/items/25.jpg",
+   "link": "https://www.coupang.com/vp/products/9380355186"
+  },
+  {
+   "no": "26",
+   "name": "RGB 튜브 데스크 시계",
+   "category": "데스크테리어",
+   "price": 135800,
+   "discount": 30,
+   "image": "assets/items/26.jpg",
+   "link": "https://www.coupang.com/vp/products/8849566708"
+  },
+  {
+   "no": "27",
+   "name": "MOVESPEED 레트로 미니 탁상시계",
+   "category": "데스크테리어",
+   "price": 29900,
+   "discount": 40,
+   "image": "assets/items/27.jpg",
+   "link": "https://www.coupang.com/vp/products/9537658577"
+  },
+  {
+   "no": "28",
+   "name": "LED 엔젤윙 사이드미러 램프",
+   "category": "차량",
+   "price": 29800,
+   "image": "assets/items/28.jpg",
+   "link": "https://www.coupang.com/vp/products/8547287683?vendorItemId=91758916709"
+  },
+  {
+   "no": "29",
+   "name": "별하늘 프로젝터 USB 무드등",
+   "category": "차량",
+   "price": 29700,
+   "discount": 46,
+   "image": "assets/items/29.jpg",
+   "link": "https://www.coupang.com/vp/products/9666320066?vendorItemId=95831926204"
+  },
+  {
+   "no": "30",
+   "name": "오토캐스트 무선 카플레이 동글",
+   "category": "차량",
+   "price": 44900,
+   "discount": 62,
+   "image": "assets/items/30.jpg",
+   "link": "https://www.coupang.com/vp/products/9307248036?vendorItemId=94539522811"
+  },
+  {
+   "no": "31",
+   "name": "티맵 Plus HUD T800",
+   "category": "차량",
+   "price": 189000,
+   "image": "assets/items/31.jpg",
+   "link": "https://www.coupang.com/vp/products/8444089365?vendorItemId=95251010226"
+  },
+  {
+   "no": "32",
+   "name": "GOOLOO A3 점프스타터 + 에어",
+   "category": "차량",
+   "price": 89000,
+   "image": "assets/items/32.jpg",
+   "link": "https://www.coupang.com/vp/products/8410826016?vendorItemId=91336206471"
+  },
+  {
+   "no": "33",
+   "name": "신지모루 LED 앰비언트 맥세이프 거치대",
+   "category": "차량",
+   "price": 18900,
+   "image": "assets/items/33.jpg",
+   "link": "https://www.coupang.com/vp/products/8829849124?vendorItemId=92716352629"
+  },
+  {
+   "no": "34",
+   "name": "차량용 냉온 컵홀더",
+   "category": "차량",
+   "price": 15900,
+   "discount": 47,
+   "image": "assets/items/34.jpg",
+   "link": "https://www.coupang.com/vp/products/8723695090"
+  },
+  {
+   "no": "35",
+   "name": "스마트 차량 디퓨저 (모션감지)",
+   "category": "차량",
+   "price": 59800,
+   "image": "assets/items/35.jpg",
+   "link": "https://www.coupang.com/vp/products/9165829970?vendorItemId=93703660825"
+  },
+  {
+   "no": "36",
+   "name": "차량용 EL 발광선 엠비언트",
+   "category": "차량",
+   "price": 9000,
+   "discount": 60,
+   "image": "assets/items/36.jpg",
+   "link": "https://www.coupang.com/vp/products/9474478778"
+  },
+  {
+   "no": "37",
+   "name": "미니 무선 차량용 청소기 에어건 3in1",
+   "category": "차량",
+   "price": 9300,
+   "discount": 84,
+   "image": "assets/items/37.jpg",
+   "link": "https://www.coupang.com/vp/products/9231250029?vendorItemId=95508186654"
+  },
+  {
+   "no": "38",
+   "name": "에디파이어 QD25 투명 블루투스 스피커",
+   "category": "IT",
+   "price": 119970,
+   "image": "assets/items/38.jpg",
+   "link": "https://www.coupang.com/vp/products/9063781424?vendorItemId=94638113842"
+  },
+  {
+   "no": "39",
+   "name": "미니 오락실 레트로 게임기",
+   "category": "IT",
+   "price": 46960,
+   "discount": 32,
+   "image": "assets/items/39.jpg",
+   "link": "https://www.coupang.com/vp/products/8985036701?vendorItemId=93992087869"
+  },
+  {
+   "no": "40",
+   "name": "픽셀아트 LED 디스플레이 64x64",
+   "category": "IT",
+   "price": 49900,
+   "image": "assets/items/40.jpg",
+   "link": "https://www.coupang.com/vp/products/9841773289?vendorItemId=96388493004"
+  },
+  {
+   "no": "41",
+   "name": "낫싱 이어 (a)",
+   "category": "IT",
+   "price": 99000,
+   "image": "assets/items/41.jpg",
+   "link": "https://www.coupang.com/vp/products/8499384169"
+  },
+  {
+   "no": "42",
+   "name": "잼데이 블루투스 CD플레이어",
+   "category": "IT",
+   "price": 68900,
+   "image": "assets/items/42.jpg",
+   "link": "https://www.coupang.com/vp/products/8146133771"
+  },
+  {
+   "no": "43",
+   "name": "AI 카메라 스마트 선글라스",
+   "category": "IT",
+   "price": 89000,
+   "discount": 47,
+   "image": "assets/items/43.jpg",
+   "link": "https://www.coupang.com/vp/products/9621204752?vendorItemId=95670719416"
+  },
+  {
+   "no": "44",
+   "name": "3in1 폴딩 맥세이프 충전기",
+   "category": "IT",
+   "price": 29180,
+   "image": "assets/items/44.jpg",
+   "link": "https://www.coupang.com/vp/products/9323543461?vendorItemId=94598426655"
+  },
+  {
+   "no": "45",
+   "name": "홈플래닛 LED 스크린바",
+   "category": "IT",
+   "price": 16730,
+   "image": "assets/items/45.jpg",
+   "link": "https://www.coupang.com/vp/products/8561386520"
+  },
+  {
+   "no": "46",
+   "name": "오아 접이식 블루투스 키보드",
+   "category": "IT",
+   "price": 34800,
+   "image": "assets/items/46.jpg",
+   "link": "https://www.coupang.com/vp/products/4382661?vendorItemId=91170356656"
+  },
+  {
+   "no": "47",
+   "name": "맥세이프 보조배터리 10000mAh",
+   "category": "IT",
+   "price": 29900,
+   "discount": 40,
+   "image": "assets/items/47.jpg",
+   "link": "https://www.coupang.com/vp/products/8653198613?vendorItemId=92120362123"
+  },
+  {
+   "no": "48",
+   "name": "모델Y 주니퍼 요크핸들",
+   "category": "테슬라",
+   "price": 270000,
+   "image": "assets/items/48.jpg",
+   "link": "https://www.coupang.com/vp/products/9131270757?vendorItemId=93838158846"
+  },
+  {
+   "no": "49",
+   "name": "LED 도어라이트 웰컴등 4도어",
+   "category": "테슬라",
+   "price": 45000,
+   "image": "assets/items/49.jpg",
+   "link": "https://www.coupang.com/vp/products/9216999512"
+  },
+  {
+   "no": "50",
+   "name": "모델3/Y HUD 디스플레이",
+   "category": "테슬라",
+   "price": 139500,
+   "image": "assets/items/50.jpg",
+   "link": "https://www.coupang.com/vp/products/9587198712?vendorItemId=92636693084"
+  },
+  {
+   "no": "51",
+   "name": "모니터 물리버튼 편의장치",
+   "category": "테슬라",
+   "priceText": "가격 확인",
+   "image": "assets/items/51.jpg",
+   "link": "https://www.coupang.com/vp/products/9056533628?vendorItemId=93486003650"
+  },
+  {
+   "no": "52",
+   "name": "고속충전 콘솔 허브 무드라이트",
+   "category": "테슬라",
+   "price": 39760,
+   "discount": 38,
+   "image": "assets/items/52.jpg",
+   "link": "https://www.coupang.com/vp/products/9494699850"
+  },
+  {
+   "no": "53",
+   "name": "사이버트럭 V2L 멀티탭",
+   "category": "테슬라",
+   "price": 180000,
+   "image": "assets/items/53.jpg",
+   "link": "https://www.coupang.com/vp/products/9711619797?vendorItemId=95983676714"
+  },
+  {
+   "no": "54",
+   "name": "사이버트럭 1:24 다이캐스트",
+   "category": "테슬라",
+   "price": 34600,
+   "image": "assets/items/54.jpg",
+   "link": "https://www.coupang.com/vp/products/8935314250?vendorItemId=93152477848"
+  },
+  {
+   "no": "55",
+   "name": "알로이 스포츠 페달",
+   "category": "테슬라",
+   "price": 26640,
+   "discount": 33,
+   "image": "assets/items/55.jpg",
+   "link": "https://www.coupang.com/vp/products/8971915249?vendorItemId=93237364354"
+  },
+  {
+   "no": "56",
+   "name": "콘솔 수납 6in1 세트",
+   "category": "테슬라",
+   "price": 38700,
+   "discount": 29,
+   "image": "assets/items/56.jpg",
+   "link": "https://www.coupang.com/vp/products/8974064638?vendorItemId=93245398929"
+  },
+  {
+   "no": "57",
+   "name": "맥세이프 모니터 거치대",
+   "category": "테슬라",
+   "price": 20060,
+   "image": "assets/items/57.jpg",
+   "link": "https://www.coupang.com/vp/products/8274893575"
+  },
+  {
+   "no": "58",
+   "name": "원터치 회전 바비큐 그릴",
+   "category": "캠핑",
+   "price": 89000,
+   "discount": 71,
+   "image": "assets/items/58.jpg",
+   "link": "https://www.coupang.com/vp/products/8617234289?vendorItemId=92119823308"
+  },
+  {
+   "no": "59",
+   "name": "원터치 팝업 텐트",
+   "category": "캠핑",
+   "price": 31900,
+   "discount": 46,
+   "image": "assets/items/59.jpg",
+   "link": "https://www.coupang.com/vp/products/8787213842?vendorItemId=95186483264"
+  },
+  {
+   "no": "60",
+   "name": "자동펌프 에어침대 40cm",
+   "category": "캠핑",
+   "price": 58800,
+   "discount": 34,
+   "image": "assets/items/60.jpg",
+   "link": "https://www.coupang.com/vp/products/8601153617?vendorItemId=91946610174"
+  },
+  {
+   "no": "61",
+   "name": "루아즈 화로대 (불멍)",
+   "category": "캠핑",
+   "price": 9430,
+   "image": "assets/items/61.jpg",
+   "link": "https://www.coupang.com/vp/products/8230666187"
+  },
+  {
+   "no": "62",
+   "name": "리클라이너 캠핑의자",
+   "category": "캠핑",
+   "price": 19800,
+   "discount": 40,
+   "image": "assets/items/62.jpg",
+   "link": "https://www.coupang.com/vp/products/9751803068?vendorItemId=96121206802"
+  },
+  {
+   "no": "63",
+   "name": "접이식 멀티툴 공구",
+   "category": "캠핑",
+   "price": 19920,
+   "discount": 28,
+   "image": "assets/items/63.jpg",
+   "link": "https://www.coupang.com/vp/products/9704648451?vendorItemId=95960227618"
+  },
+  {
+   "no": "64",
+   "name": "스탠리 쿨러 아이스박스",
+   "category": "캠핑",
+   "price": 80450,
+   "discount": 31,
+   "image": "assets/items/64.jpg",
+   "link": "https://www.coupang.com/vp/products/1821246794?vendorItemId=91672762939"
+  },
+  {
+   "no": "65",
+   "name": "무쇠 그리들팬 세트",
+   "category": "캠핑",
+   "price": 18940,
+   "image": "assets/items/65.jpg",
+   "link": "https://www.coupang.com/vp/products/7999741196?vendorItemId=89319927193"
+  },
+  {
+   "no": "66",
+   "name": "경량 롤테이블",
+   "category": "캠핑",
+   "price": 13300,
+   "discount": 61,
+   "image": "assets/items/66.jpg",
+   "link": "https://www.coupang.com/vp/products/9640958402"
+  }
+ ]
 }

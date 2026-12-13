@@ -1,4 +1,4 @@
-const CATEGORIES = ['전체', '데스크테리어', '차량', 'IT', '키덜트'];
+const CATEGORIES = ['전체', '키덜트', '데스크테리어', '차량', '테슬라', 'IT', '캠핑'];
 
 const state = {
   items: [],
@@ -71,33 +71,16 @@ function bindSearch() {
 
 function readUrl() {
   const params = new URLSearchParams(location.search);
-  const no = params.get('no');
   const cat = params.get('cat');
   const q = params.get('q');
-  const hash = decodeURIComponent((location.hash || '').replace(/^#/, ''));
 
-  if (no && /^\d+$/.test(no.trim())) {
-    state.q = no.trim().padStart(2, '0');
-  } else if (hash && /^\d+$/.test(hash.trim())) {
-    state.q = hash.trim().padStart(2, '0');
-  } else if (q) {
-    state.q = q;
-  }
-
+  if (q) state.q = q;
   if (cat && CATEGORIES.includes(cat)) state.cat = cat;
   if (state.q) el.q.value = state.q;
 }
 
-function isNumber(q) {
-  return /^\d+$/.test(q);
-}
-
 function matchItem(item, q) {
-  const no = String(item.no ?? '');
   if (!q) return true;
-  if (isNumber(q)) {
-    return no === q || no === q.padStart(no.length, '0') || no.startsWith(q);
-  }
   const name = String(item.name ?? '').toLowerCase();
   const cat = String(item.category ?? '').toLowerCase();
   return name.includes(q) || cat.includes(q);
@@ -147,7 +130,6 @@ function card(item) {
   a.href = item.link;
   a.target = '_blank';
   a.rel = 'noopener noreferrer sponsored';
-  a.dataset.no = item.no ?? '';
 
   const thumb = document.createElement('div');
   thumb.className = 'thumb';
@@ -162,13 +144,10 @@ function card(item) {
 
   const meta = document.createElement('div');
   meta.className = 'meta';
-  const no = document.createElement('span');
-  no.className = 'no';
-  no.textContent = item.no ?? '';
   const cat = document.createElement('span');
   cat.className = 'cat';
   cat.textContent = item.category ?? '';
-  meta.append(no, cat);
+  meta.append(cat);
 
   const name = document.createElement('h2');
   name.className = 'name';
@@ -202,8 +181,7 @@ function formatPrice(price, priceText) {
 function syncUrl() {
   const params = new URLSearchParams();
   const q = state.q.trim();
-  if (isNumber(q)) params.set('no', q.padStart(2, '0'));
-  else if (q) params.set('q', q);
+  if (q) params.set('q', q);
   if (state.cat !== '전체') params.set('cat', state.cat);
 
   const query = params.toString();

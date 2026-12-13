@@ -3,11 +3,11 @@
 쿠팡 쇼퍼블 `@mens.pick.kr` 릴스에서 소개한 상품을 번호로 찾는 링크 허브입니다.
 
 - 라이브: https://fearofdata.github.io/mens-pick/
-- 구조: `index.html` + `styles.css` + `app.js` + `data.json` + `assets/items/`
+- 구조: `index.html` + `styles.css` + `app.js` + `data.json` + 상품 이미지
 
 ## 상품 추가하는 법
 
-1. 상품 이미지를 `assets/items/`에 `번호.jpg`로 넣습니다. (예: `02.jpg`)
+1. 상품 이미지를 `assets/items/`에 `번호.jpg`로 넣습니다. (예: `02.jpg`, 폴더가 없으면 만듭니다)
 2. `data.json`의 `items` 배열 맨 위에 한 줄을 추가합니다. 번호는 최신 상품이 가장 큰 번호가 되도록 올립니다.
 
 ```json

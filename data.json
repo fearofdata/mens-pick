@@ -54,6 +54,58 @@
       "discount": 0,
       "image": "assets/items/06.jpg",
       "link": "https://link.coupang.com/a/jrMJuEch08"
+    },
+    {
+      "no": "07",
+      "name": "디붐 디투 프로 픽셀아트 미니 블루투스 스피커",
+      "category": "데스크테리어",
+      "price": 85120,
+      "image": "assets/items/07.jpg",
+      "link": "https://link.coupang.com/a/jrS1uBhywu",
+      "discount": 34
+    },
+    {
+      "no": "08",
+      "name": "디붐 타임즈게이트 2세대 픽셀아트 디스플레이보드",
+      "category": "데스크테리어",
+      "price": 140400,
+      "image": "assets/items/08.jpg",
+      "link": "https://link.coupang.com/a/jrTw30WkuG",
+      "discount": 10
+    },
+    {
+      "no": "09",
+      "name": "샤오미 LED 컴퓨터 모니터 조명 라이트 바, 블랙",
+      "category": "데스크테리어",
+      "price": 50940,
+      "image": "assets/items/09.jpg",
+      "link": "https://link.coupang.com/a/jrTJinSgQm",
+      "discount": 10
+    },
+    {
+      "no": "10",
+      "name": "플레오맥스 RGB LED 국기 장패드 PMP-RGB5",
+      "category": "데스크테리어",
+      "price": 13120,
+      "image": "assets/items/10.jpg",
+      "link": "https://link.coupang.com/a/jrTNYUl9sO"
+    },
+    {
+      "no": "11",
+      "name": "카멜 싱글 거치대 모니터암 CA1, 화이트",
+      "category": "데스크테리어",
+      "price": 29000,
+      "image": "assets/items/11.jpg",
+      "link": "https://link.coupang.com/a/jrTRUG3tGS"
+    },
+    {
+      "no": "12",
+      "name": "루메나 LED 캠핑랜턴 5.1CH MAX 2, 메탈릭베이지",
+      "category": "캠핑",
+      "price": 169000,
+      "image": "assets/items/12.jpg",
+      "link": "https://link.coupang.com/a/jrTWUMz6xU",
+      "discount": 22
     }
   ]
 }

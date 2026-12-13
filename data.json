@@ -9,6 +9,51 @@
       "discount": 24,
       "image": "assets/items/01.jpg",
       "link": "https://link.coupang.com/a/jqkXuQuumi"
+    },
+    {
+      "no": "02",
+      "name": "대호토이즈 벤츠 AMG G63 RC카 (1:14, 화이트)",
+      "category": "키덜트",
+      "price": 44820,
+      "discount": 4,
+      "image": "assets/items/02.jpg",
+      "link": "https://link.coupang.com/a/jrME0tiOM8"
+    },
+    {
+      "no": "03",
+      "name": "베이스어스 4세대 블루라이트차단 모니터 LED 조명 스크린바",
+      "category": "데스크테리어",
+      "price": 44010,
+      "discount": 26,
+      "image": "assets/items/03.jpg",
+      "link": "https://link.coupang.com/a/jrLQuYwpye"
+    },
+    {
+      "no": "04",
+      "name": "샤오미 무선 미니 청소기 SSXCQ01XY",
+      "category": "차량",
+      "price": 56620,
+      "discount": 5,
+      "image": "assets/items/04.jpg",
+      "link": "https://link.coupang.com/a/jrLO6u6UJE"
+    },
+    {
+      "no": "05",
+      "name": "프리플로우 아콘 AK74 노브 LCD 유무선 기계식 키보드 (저소음 라임V3)",
+      "category": "IT",
+      "price": 77000,
+      "discount": 13,
+      "image": "assets/items/05.jpg",
+      "link": "https://link.coupang.com/a/jrMfHacmKi"
+    },
+    {
+      "no": "06",
+      "name": "앱코 K560 축교환 레인보우 무빙 LED 기계식 키보드 (적축)",
+      "category": "IT",
+      "price": 30900,
+      "discount": 0,
+      "image": "assets/items/06.jpg",
+      "link": "https://link.coupang.com/a/jrMJuEch08"
     }
   ]
 }

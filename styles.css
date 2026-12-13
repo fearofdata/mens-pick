@@ -41,7 +41,20 @@ img{max-width:100%}
 /* header */
 .head{padding:24px 0 16px}
 
-.brand{display:flex;align-items:baseline;gap:8px}
+.brand{display:flex;align-items:center;gap:10px}
+
+.logo{
+  flex:0 0 auto;
+  display:block;
+  width:36px;
+  height:36px;
+  border:1px solid var(--line);
+  border-radius:6px;
+  background:var(--bg-soft);
+  object-fit:cover;
+}
+
+.brand-text{display:flex;align-items:baseline;gap:8px;min-width:0}
 
 .wordmark{
   margin:0;
@@ -256,6 +269,8 @@ img{max-width:100%}
 
 @media (min-width:700px){
   .head{padding:40px 0 24px}
+  .brand{gap:12px}
+  .logo{width:44px;height:44px;border-radius:8px}
   .wordmark{font-size:25px}
   .tagline{font-size:13px;margin-top:8px}
   .toolbar{padding-top:8px}
